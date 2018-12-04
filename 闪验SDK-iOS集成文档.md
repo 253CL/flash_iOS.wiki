@@ -523,6 +523,7 @@ HTMLResource.bundle 文件夹为电信资源文件夹，可用同名图片替换
  UIColor *sloganTextColor;
 
 ```
+
 ##### 移动授权页添加自定义控件示例：
 - **ObjC**:
 
@@ -561,6 +562,7 @@ HTMLResource.bundle 文件夹为电信资源文件夹，可用同名图片替换
 ```
 
 - **Swift**:
+
     ```swift
     @IBAction func quickLogin(_ sender: UIButton) {
         ...
@@ -632,6 +634,7 @@ NSNumber * UAPageLoadingResHeight;//设置Loading动画高度
 //添加自定义控件
 void (^cuccCustomAreaView)(UIView *customAreaView);
 ```
+
 ##### 联通授权页添加自定义控件示例：
 
 - **ObjC**:
