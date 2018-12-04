@@ -551,15 +551,15 @@ HTMLResource.bundle 文件夹为电信资源文件夹，可用同名图片替换
             });
         };
         ...
-}
-//移动授权页 点击其他方式登录
--(void)otherLoginWayBtnClicedCMCC:(UIButton *)sender{
+     }
+    //移动授权页 点击其他方式登录
+    -(void)otherLoginWayBtnClicedCMCC:(UIButton *)sender{
         dispatch_async(dispatch_get_main_queue(), ^{
             [self.navigationController.viewControllers.lastObject dismissViewControllerAnimated:YES completion:nil];
         });
         [SVProgressHUD showInfoWithStatus:@"用户使用手机验证码进行注册登录"];
-}
-```
+    }
+    ```
 
 - **Swift**:
 
