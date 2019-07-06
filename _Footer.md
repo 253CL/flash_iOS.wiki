@@ -170,8 +170,3 @@ dispatch_async(dispatch_get_main_queue(), ^{
 
 
 <a name="23Kzb"></a>
-# 服务端问题
-
-**1.错误****：****appId****不能为空**<br />{"message":"请求非法，appId不能为空","code":"403000"}<br />请检测是否传入appId字段。如传入请确保请求参数Body以multipart/form-data方式提交。<br /> <br />**2.****错误****：****请求非法，签名验证不通过**<br />{"message":"请求非法，签名验证不通过","code":"403000"}<br />请确保SDK返回的参数都传入，且不能多传不能少传。如参数传入正确请确保参数使用POST方法，Body以multipart/form-data提交。SDK返回的字段accessToken、device和sign是Base64字符串格式字符串，其中会包含特殊字符，在客户APP发送到客户服务端和客户服务端发送到闪验后端这个两个环节都有可能导致特殊字符丢失，所以在提交数据到闪验后端前请检查数据内容正确性。客户APP与客户后台服务交互时应避免使用URL拼接字符串的传值方式。<br />** **<br />**3.错误：请求非法，timestamp超时**<br />** **{"message":"请求非法，timestamp超时","code":"403000"}<br />请使用SDK中返回的timestamp时间作为请求参数，且请求参数中的timestamp时间与当前时间相差在三分钟以内。
-
-**4.错误：请求非法，重复请求**<br />** **{"message":"请求非法，重复请求","code":"403000"}<br />请确保请求参数中randoms字段的值唯一。每次从SDK获取的数据只能用于请求一次闪验后端获取手机号接口，否则会报此错误。 有必要检查是否APP前端和后端都调用了闪验服务端接口，推荐闪验服务端接口只由客户服务端调用，闪验技术逻辑图见：产品指南>业务流程。<br /> <br />**5.返回参数mobileName密文无法解密**<br />mobileName加密方式为DES加密算法，使用CBC模式，PKCS5Padding填充原则。<br />CBC模式对应的iv偏移向量为：byte[] iv = { 1, 2, 3, 4, 5, 6, 7, 8 }。
