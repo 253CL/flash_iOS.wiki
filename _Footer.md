@@ -166,7 +166,7 @@ dispatch_async(dispatch_get_main_queue(), ^{
 
 **13.关于重签名打包【重签名】**<br />sdk读取的是工程中的_CFBundleIdentif_ier,请确保项目工程中配置的_CFBundleIdentif_ier与闪验后台申请的BundleID一致即可
 
-**14.220版本CheckBox隐藏时电信用户提示“请勾选协议”【CheckBox、CheckBox 隐藏、请勾选协议】**<br />闪验授权登录页各运营商协议默认勾选，用户可自行设置默认状态且勾选框CheckBox默认不隐藏。当用户设置checkBox隐藏时，电信用户登录就会提示“请勾选协议”，导致用户无法进行登录操作。<br />暂处理方式：设置checkbox显示，同时checkBox开放了一个尺寸设置属性，只要单独设置checkBox的size为{0,0}即可达到隐藏checkbox的目的<br />**
+**14.220版本CheckBox隐藏时电信用户提示“请勾选协议”【CheckBox、CheckBox 隐藏、请勾选协议】**<br />闪验授权登录页各运营商协议默认勾选，用户可自行设置默认状态且勾选框CheckBox默认不隐藏。当用户设置checkBox隐藏时，电信用户登录就会提示“请勾选协议”，导致用户无法进行登录操作。<br />暂处理方式：设置checkbox显示，同时checkBox开放了一个尺寸设置属性，只要单独设置checkBox的size为{0,0}即可达到隐藏checkbox的目的<br />
 
 
 <a name="23Kzb"></a>
